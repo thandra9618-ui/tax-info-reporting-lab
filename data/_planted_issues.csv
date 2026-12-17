@@ -1,0 +1,15 @@
+issue,description
+expired_w8ben,W-8BEN signed in 2022 expired on 31 Dec 2025; legacy kept applying the treaty rate in 2026
+uncured_us_birthplace,W-8BEN holder born in the US with no cure documents; legacy applied the treaty rate
+us_address_change,W-8BEN holder moved to a US address (change in circumstances); legacy kept the treaty rate
+w9_missing_tin,W-9 on file without a TIN; legacy did not apply backup withholding
+b_notice,IRS B-notice received for an incorrect TIN; legacy did not start backup withholding
+non_treaty_claim,"Treaty rate claimed by residents of countries with no US treaty (SG, HK, AE, BR)"
+invalid_giin,W-8BEN-E claiming participating FFI status with a malformed or unlisted GIIN
+passive_nfe_no_cp,Passive NFE with no controlling persons recorded (CRS)
+over_withholding,Valid treaty claims (IE/GB residents) withheld at 30% instead of 15%
+ledger_break,"One coupon event: income ledger posted, but 3 entitlements missing from the tax reporting feed"
+late_deposit,One quarter-monthly 1042 deposit made 5 weekdays late (4 US business days: Juneteenth falls in between)
+short_deposit,One 945 backup-withholding deposit short
+duplicate_tin,The same US TIN on two unrelated accounts
+missing_dob,CRS-reportable individuals with no date of birth on file

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified stand-in for the OECD CRS stf types (urn:oecd:ties:crsstf:v5). Not the official schema. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:oecd:ties:crsstf:v5" elementFormDefault="qualified">
+  <xs:element name="DocTypeIndic">
+    <xs:simpleType><xs:restriction base="xs:string">
+      <xs:enumeration value="OECD0"/><xs:enumeration value="OECD1"/><xs:enumeration value="OECD2"/><xs:enumeration value="OECD3"/>
+      <xs:enumeration value="OECD10"/><xs:enumeration value="OECD11"/><xs:enumeration value="OECD12"/><xs:enumeration value="OECD13"/>
+    </xs:restriction></xs:simpleType>
+  </xs:element>
+  <xs:element name="DocRefId"><xs:simpleType><xs:restriction base="xs:string"><xs:minLength value="1"/><xs:maxLength value="200"/></xs:restriction></xs:simpleType></xs:element>
+</xs:schema>

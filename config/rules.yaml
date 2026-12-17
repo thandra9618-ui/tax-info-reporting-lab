@@ -1,0 +1,64 @@
+# Tax information reporting rules for a fictional Dublin custodian, "Liffey Custody Services DAC".
+# It acts as a Qualified Intermediary with primary chapter 3/4 withholding and Form 1099 responsibility for US income,
+# and as an Irish Reporting Financial Institution for FATCA (Model 1 IGA) and CRS.
+institution:
+  name: Liffey Custody Services DAC (fictional)
+  giin: "LFC4K7.00000.LE.372"
+  irish_tax_number: "9999999XA"
+  country: IE
+tax_year: 2026
+seed: 1042
+run_date: "2027-01-08"        # year-end run, before the first filing deadlines
+
+rates:
+  backup_withholding: 0.24
+  nra_statutory: 0.30          # chapter 3 default on US-source FDAP income to foreign persons
+  chapter4: 0.30               # FATCA withholding on withholdable payments to undocumented entities / NPFFIs
+
+# Portfolio-dividend rates under US income tax treaties (individuals and companies holding < 10%).
+# Countries absent from this table have no US income tax treaty -> 30%.
+treaty_dividend_rates:
+  IE: 0.15
+  GB: 0.15
+  DE: 0.15
+  FR: 0.15
+  NL: 0.15
+  ES: 0.15
+  IT: 0.15
+  CH: 0.15
+  CA: 0.15
+  JP: 0.10
+  CN: 0.10
+  IN: 0.25
+no_treaty: [SG, HK, BR, AE]
+
+# CRS: Ireland participates, the US does not (US persons are reported under FATCA).
+crs_reporting_country: IE
+crs_non_participating: [US]
+
+# Foreign tax withheld at source on non-US dividends (relevant to 1099-DIV box 7 for US holders)
+foreign_dividend_wht: {IE: 0.25, DE: 0.26375, GB: 0.0, FR: 0.25}
+
+form_1042s:
+  income_codes: {US_DIVIDEND: "06", US_INTEREST: "01"}
+  ch3_exemption: {treaty_exempt: "04", portfolio_interest: "05"}
+  ch3_status: {individual: "16", corporation: "15"}
+  ch4_exemption_not_subject: "15"
+  note: >-
+    Chapter 4 recipient status codes and any 2026 codes for reduced treaty rates should be mapped from the final
+    Instructions for Form 1042-S for the filing year before production use.
+
+deadlines:   # tax year 2026
+  "1099 recipient statements": "2027-02-16"     # brokers' consolidated statements: 15 Feb (falls on a weekend/holiday -> next business day)
+  "1042-S to recipients and IRS": "2027-03-15"
+  "Form 1042 annual return": "2027-03-15"
+  "1099 e-file with IRS": "2027-03-31"
+  "FATCA and CRS return to Revenue": "2027-06-30"
+
+us_indicia_cures:   # documents needed to rely on a W-8BEN despite each indicium
+  us_birthplace: [non_us_passport, citizenship_explanation]
+  us_address: [non_us_passport, address_explanation]
+  us_phone: [non_us_passport]
+  standing_instructions_us: [non_us_passport, instructions_explanation]
+  poa_us_address: [non_us_passport]
+  in_care_of_only: [non_us_passport]

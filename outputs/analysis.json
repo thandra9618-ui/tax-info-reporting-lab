@@ -1,0 +1,323 @@
+{
+ "institution": "Liffey Custody Services DAC (fictional)",
+ "tax_year": 2026,
+ "run_date": "2027-01-08",
+ "population": {
+  "accounts": 2000,
+  "individuals": 1420,
+  "entities": 580,
+  "payments": 24529,
+  "gross_income_usd": 79497470.46000001,
+  "us_source_usd": 77787805.82,
+  "doc_status": {
+   "W-8 valid": 1683,
+   "W-9 valid": 277,
+   "W-9 deficient": 26,
+   "W-8 unreliable (US indicia)": 14
+  },
+  "forms": {
+   "W-8BEN": 1180,
+   "W-8BEN-E": 517,
+   "W-9": 303
+  }
+ },
+ "withholding": {
+  "by_finding": {
+   "OK": {
+    "n": 23713,
+    "usd": -0.68
+   },
+   "OVER-WITHHELD": {
+    "n": 140,
+    "usd": 10639.4
+   },
+   "UNDER-WITHHELD": {
+    "n": 676,
+    "usd": -994603.84
+   }
+  },
+  "under_withheld_usd": 994603.84,
+  "over_withheld_usd": 10639.399999999998,
+  "accounts_wrong": 74,
+  "by_basis": {
+   "presumed foreign: W-8 expired": -770326.84,
+   "presumed US: uncured indicia (us_birthplace)": -92999.36,
+   "backup: missing TIN": -36377.56,
+   "backup: TIN format; duplicate TIN": -32734.16,
+   "backup: B-notice": -24723.54,
+   "chapter 4: GIIN not verified": -19343.06,
+   "presumed US: uncured indicia (us_address)": -15234.36,
+   "no valid treaty claim": -2827.44,
+   "treaty rate IE": 2759.48,
+   "treaty rate GB": 7842.4
+  },
+  "regime_mismatch_accounts": 14
+ },
+ "forms": {
+  "1099_div": 279,
+  "1099_int": 212,
+  "1042s": 2767,
+  "1042s_recipients": 1673,
+  "1099_div_total": 1166876.7999999998,
+  "1099_int_total": 11631209.5,
+  "1099_backup_reported": 85534.88,
+  "1042s_gross": 63687037.620000005,
+  "1042s_by_code_rate": [
+   {
+    "income_code": "01",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "0.00",
+    "box2_gross": "55045885.5"
+   },
+   {
+    "income_code": "01",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "30.00",
+    "box2_gross": "2513136.5"
+   },
+   {
+    "income_code": "01",
+    "box3_chapter": "4",
+    "box3b_ch3_rate": "",
+    "box2_gross": "58062.5"
+   },
+   {
+    "income_code": "06",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "10.00",
+    "box2_gross": "355985.32"
+   },
+   {
+    "income_code": "06",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "15.00",
+    "box2_gross": "4373580.72"
+   },
+   {
+    "income_code": "06",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "25.00",
+    "box2_gross": "396131.36"
+   },
+   {
+    "income_code": "06",
+    "box3_chapter": "3",
+    "box3b_ch3_rate": "30.00",
+    "box2_gross": "932528.76"
+   },
+   {
+    "income_code": "06",
+    "box3_chapter": "4",
+    "box3b_ch3_rate": "",
+    "box2_gross": "11726.96"
+   }
+  ]
+ },
+ "returns": {
+  "1042": {
+   "liability_usd": 1845304.3399999999,
+   "withheld_reported_usd": 1052807.0,
+   "paid_by_agent_usd": 792497.34,
+   "refunds_before_filing_usd": 10601.880000000001,
+   "deposited_usd": 1068756.6400000001,
+   "reclass_out_usd": 5347.76,
+   "reclass_in_usd": 0.0,
+   "balance_due_usd": 792497.3399999996
+  },
+  "945": {
+   "liability_usd": 287641.38,
+   "withheld_reported_usd": 85534.88,
+   "paid_by_agent_usd": 202106.49999999997,
+   "refunds_before_filing_usd": 37.52,
+   "deposited_usd": 80074.64000000001,
+   "reclass_out_usd": 0.0,
+   "reclass_in_usd": 5347.76,
+   "balance_due_usd": 202256.5
+  }
+ },
+ "xml": {
+  "crs": {
+   "accounts": 1173,
+   "controlling_persons": 171,
+   "by_holder_type": {
+    "CRS102": 1049,
+    "CRS101": 120,
+    "CRS103": 4
+   },
+   "by_country": {
+    "GB": 217,
+    "DE": 122,
+    "IN": 116,
+    "FR": 105,
+    "CH": 77,
+    "SG": 64,
+    "JP": 60,
+    "ES": 59,
+    "NL": 58,
+    "BR": 53,
+    "HK": 51,
+    "CA": 49,
+    "CN": 46,
+    "IT": 45,
+    "AE": 36,
+    "IE": 15
+   },
+   "tin_unknown": 0,
+   "dob_missing": 7,
+   "schema_errors": []
+  },
+  "fatca": {
+   "accounts": 286,
+   "substantial_owners": 5,
+   "by_holder_type": {
+    "Individual": 254,
+    "FATCA104": 27,
+    "FATCA102": 5
+   },
+   "tin_missing": 28,
+   "schema_errors": []
+  }
+ },
+ "controls": [
+  {
+   "control_id": "C01",
+   "control": "Documentation validity and expiry",
+   "owner": "Tax Operations",
+   "exceptions": 23,
+   "amount_usd": 770326.84,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C02",
+   "control": "US indicia and cures",
+   "owner": "Tax Operations",
+   "exceptions": 14,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C03",
+   "control": "TIN validation (missing, format, duplicate, B-notice)",
+   "owner": "Tax Operations",
+   "exceptions": 16,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C04",
+   "control": "Treaty eligibility",
+   "owner": "Tax Technical",
+   "exceptions": 6,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C05",
+   "control": "GIIN verification against the IRS FFI list",
+   "owner": "Tax Operations",
+   "exceptions": 4,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C06",
+   "control": "Withholding rate applied vs documentation",
+   "owner": "Tax Operations",
+   "exceptions": 88,
+   "amount_usd": 1010591.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C07",
+   "control": "Income reconciliation: ledger vs tax reporting feed",
+   "owner": "Tax Reporting",
+   "exceptions": 1,
+   "amount_usd": 48348.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C08",
+   "control": "Tax withheld reconciliation: ledger vs feed vs forms",
+   "owner": "Tax Reporting",
+   "exceptions": 0,
+   "amount_usd": 0.0,
+   "result": "PASS"
+  },
+  {
+   "control_id": "C09",
+   "control": "Deposits to the IRS: on time and in full",
+   "owner": "Tax Payments",
+   "exceptions": 2,
+   "amount_usd": 140497.84,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C10",
+   "control": "CRS data completeness",
+   "owner": "Tax Reporting",
+   "exceptions": 12,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  },
+  {
+   "control_id": "C11",
+   "control": "Form 1042-S integrity",
+   "owner": "Tax Reporting",
+   "exceptions": 0,
+   "amount_usd": 0.0,
+   "result": "PASS"
+  },
+  {
+   "control_id": "C12",
+   "control": "FATCA reportable accounts without a US TIN",
+   "owner": "Tax Operations",
+   "exceptions": 28,
+   "amount_usd": 0.0,
+   "result": "EXCEPTIONS"
+  }
+ ],
+ "exceptions": {
+  "total": 194,
+  "high": 128,
+  "by_control": {
+   "C01": 23,
+   "C02": 14,
+   "C03": 16,
+   "C04": 6,
+   "C05": 4,
+   "C06": 88,
+   "C07": 1,
+   "C09": 2,
+   "C10": 12,
+   "C12": 28
+  }
+ },
+ "deposits": {
+  "OK": 20,
+  "LATE": 1,
+  "SHORT": 1
+ },
+ "reconciliation": {
+  "events": 58,
+  "breaks": 1,
+  "break_usd": 48348.0
+ },
+ "audit_sample": {
+  "tested": 25,
+  "fail": 5,
+  "payments": 298
+ },
+ "answer_key": {
+  "planted": 92,
+  "with_effect": 91,
+  "found": 91,
+  "false_positives": 0
+ },
+ "deadlines": {
+  "1099 recipient statements": "2027-02-16",
+  "1042-S to recipients and IRS": "2027-03-15",
+  "Form 1042 annual return": "2027-03-15",
+  "1099 e-file with IRS": "2027-03-31",
+  "FATCA and CRS return to Revenue": "2027-06-30"
+ }
+}

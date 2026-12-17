@@ -1,0 +1,21 @@
+[project]
+name = "tax-info-reporting-lab"
+version = "1.0.0"
+description = "FATCA / CRS tax information reporting lab: W-8/W-9 validation, withholding, 1099 and 1042-S, CRS and FATCA XML, controls"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731"]
+
+[tool.ruff.lint.per-file-ignores]
+# sheet subtitles, Excel formulas and report prose are long strings by nature
+"excel/build_workbook.py" = ["E501"]
+"report/build_report.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

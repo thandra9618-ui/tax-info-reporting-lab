@@ -1,0 +1,195 @@
+exception_id,control_id,control,reference,issue,amount_usd,severity,owner,action
+EX0001,C01,Documentation validity and expiry,LCS100014,W-8 expired 2025-12-31; payments made after expiry,228.52,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0002,C01,Documentation validity and expiry,LCS100186,W-8 expired 2025-12-31; payments made after expiry,678.0,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0003,C01,Documentation validity and expiry,LCS100241,W-8 expired 2025-12-31; payments made after expiry,-0.0,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0004,C01,Documentation validity and expiry,LCS100263,W-8 expired 2025-12-31; payments made after expiry,2209.68,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0005,C01,Documentation validity and expiry,LCS100285,W-8 expired 2025-12-31; payments made after expiry,22455.68,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0006,C01,Documentation validity and expiry,LCS100295,W-8 expired 2025-12-31; payments made after expiry,4920.78,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0007,C01,Documentation validity and expiry,LCS100379,W-8 expired 2025-12-31; payments made after expiry,3045.18,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0008,C01,Documentation validity and expiry,LCS100418,W-8 expired 2025-12-31; payments made after expiry,5013.6,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0009,C01,Documentation validity and expiry,LCS100472,W-8 expired 2025-12-31; payments made after expiry,35860.42,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0010,C01,Documentation validity and expiry,LCS100558,W-8 expired 2025-12-31; payments made after expiry,21128.7,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0011,C01,Documentation validity and expiry,LCS100564,W-8 expired 2025-12-31; payments made after expiry,410279.66,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0012,C01,Documentation validity and expiry,LCS100619,W-8 expired 2025-12-31; payments made after expiry,12012.0,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0013,C01,Documentation validity and expiry,LCS100635,W-8 expired 2025-12-31; payments made after expiry,848.32,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0014,C01,Documentation validity and expiry,LCS100942,W-8 expired 2025-12-31; payments made after expiry,5545.38,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0015,C01,Documentation validity and expiry,LCS100953,W-8 expired 2025-12-31; payments made after expiry,17480.96,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0016,C01,Documentation validity and expiry,LCS100954,W-8 expired 2025-12-31; payments made after expiry,182053.56,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0017,C01,Documentation validity and expiry,LCS101033,W-8 expired 2025-12-31; payments made after expiry,5052.12,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0018,C01,Documentation validity and expiry,LCS101091,W-8 expired 2025-12-31; payments made after expiry,17665.08,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0019,C01,Documentation validity and expiry,LCS101102,W-8 expired 2025-12-31; payments made after expiry,11180.68,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0020,C01,Documentation validity and expiry,LCS101135,W-8 expired 2025-12-31; payments made after expiry,9171.0,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0021,C01,Documentation validity and expiry,LCS101151,W-8 expired 2025-12-31; payments made after expiry,537.68,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0022,C01,Documentation validity and expiry,LCS101240,W-8 expired 2025-12-31; payments made after expiry,2607.44,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0023,C01,Documentation validity and expiry,LCS101407,W-8 expired 2025-12-31; payments made after expiry,352.4,High,Tax Operations,Request new W-8BEN; treat as undocumented until received
+EX0024,C02,US indicia and cures,LCS100121,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0025,C02,US indicia and cures,LCS100138,Uncured US indicia: us_address; needs address_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0026,C02,US indicia and cures,LCS100328,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0027,C02,US indicia and cures,LCS100456,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0028,C02,US indicia and cures,LCS100544,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0029,C02,US indicia and cures,LCS100633,Uncured US indicia: us_address; needs address_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0030,C02,US indicia and cures,LCS100732,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0031,C02,US indicia and cures,LCS100735,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0032,C02,US indicia and cures,LCS100835,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0033,C02,US indicia and cures,LCS100968,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0034,C02,US indicia and cures,LCS101027,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0035,C02,US indicia and cures,LCS101174,Uncured US indicia: us_address; needs address_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0036,C02,US indicia and cures,LCS101391,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0037,C02,US indicia and cures,LCS101414,Uncured US indicia: us_birthplace; needs citizenship_explanation;non_us_passport,0.0,High,Tax Operations,Obtain cure documents or a W-9; treat as US person meanwhile
+EX0038,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100013,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0039,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100030,B-notice,0.0,High,Tax Operations,Send B-notice to payee; backup withhold until corrected
+EX0040,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100066,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0041,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100111,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0042,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100319,TIN format,0.0,High,Tax Operations,Solicit corrected W-9; apply backup withholding
+EX0043,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100319,duplicate TIN,0.0,Medium,Tax Operations,Confirm identity of both holders
+EX0044,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100369,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0045,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100470,B-notice,0.0,High,Tax Operations,Send B-notice to payee; backup withhold until corrected
+EX0046,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100758,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0047,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100762,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0048,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS100828,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0049,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS101081,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0050,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS101105,B-notice,0.0,High,Tax Operations,Send B-notice to payee; backup withhold until corrected
+EX0051,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS101192,missing TIN,0.0,High,Tax Operations,Solicit TIN; apply backup withholding
+EX0052,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS101349,B-notice,0.0,High,Tax Operations,Send B-notice to payee; backup withhold until corrected
+EX0053,C03,"TIN validation (missing, format, duplicate, B-notice)",LCS101424,duplicate TIN,0.0,Medium,Tax Operations,Confirm identity of both holders
+EX0054,C04,Treaty eligibility,LCS100085,"Treaty rate claimed for AE, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0055,C04,Treaty eligibility,LCS100316,"Treaty rate claimed for BR, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0056,C04,Treaty eligibility,LCS100545,"Treaty rate claimed for HK, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0057,C04,Treaty eligibility,LCS100655,"Treaty rate claimed for HK, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0058,C04,Treaty eligibility,LCS101094,"Treaty rate claimed for HK, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0059,C04,Treaty eligibility,LCS101202,"Treaty rate claimed for BR, which has no US income tax treaty",0.0,High,Tax Technical,Withhold at 30%
+EX0060,C05,GIIN verification against the IRS FFI list,LCS101439,GIIN not on IRS FFI list,0.0,High,Tax Operations,Verify GIIN; chapter 4 withholding until verified
+EX0061,C05,GIIN verification against the IRS FFI list,LCS101638,GIIN format,0.0,High,Tax Operations,Verify GIIN; chapter 4 withholding until verified
+EX0062,C05,GIIN verification against the IRS FFI list,LCS101824,GIIN format,0.0,High,Tax Operations,Verify GIIN; chapter 4 withholding until verified
+EX0063,C05,GIIN verification against the IRS FFI list,LCS101862,GIIN not on IRS FFI list,0.0,High,Tax Operations,Verify GIIN; chapter 4 withholding until verified
+EX0064,C06,Withholding rate applied vs documentation,LCS100013,under-withheld on 6 payments: backup: missing TIN,882.16,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0065,C06,Withholding rate applied vs documentation,LCS100014,under-withheld on 12 payments: presumed foreign: W-8 expired,228.52,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0066,C06,Withholding rate applied vs documentation,LCS100030,under-withheld on 14 payments: backup: B-notice,1237.38,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0067,C06,Withholding rate applied vs documentation,LCS100066,under-withheld on 8 payments: backup: missing TIN,192.24,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0068,C06,Withholding rate applied vs documentation,LCS100085,under-withheld on 4 payments: no valid treaty claim,229.16,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0069,C06,Withholding rate applied vs documentation,LCS100111,under-withheld on 6 payments: backup: missing TIN,1039.6,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0070,C06,Withholding rate applied vs documentation,LCS100121,under-withheld on 12 payments: presumed US: uncured indicia (us_birthplace),484.62,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0071,C06,Withholding rate applied vs documentation,LCS100122,over-withheld on 8 payments: treaty rate IE,337.6,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0072,C06,Withholding rate applied vs documentation,LCS100138,under-withheld on 8 payments: presumed US: uncured indicia (us_address),9182.28,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0073,C06,Withholding rate applied vs documentation,LCS100186,under-withheld on 6 payments: presumed foreign: W-8 expired,678.0,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0074,C06,Withholding rate applied vs documentation,LCS100202,over-withheld on 8 payments: treaty rate GB,109.08,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0075,C06,Withholding rate applied vs documentation,LCS100263,under-withheld on 12 payments: presumed foreign: W-8 expired,2209.68,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0076,C06,Withholding rate applied vs documentation,LCS100285,under-withheld on 10 payments: presumed foreign: W-8 expired,22455.68,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0077,C06,Withholding rate applied vs documentation,LCS100295,under-withheld on 14 payments: presumed foreign: W-8 expired,4920.78,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0078,C06,Withholding rate applied vs documentation,LCS100316,under-withheld on 4 payments: no valid treaty claim,60.92,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0079,C06,Withholding rate applied vs documentation,LCS100319,under-withheld on 20 payments: backup: TIN format; duplicate TIN,32734.16,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0080,C06,Withholding rate applied vs documentation,LCS100328,under-withheld on 10 payments: presumed US: uncured indicia (us_birthplace),1555.94,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0081,C06,Withholding rate applied vs documentation,LCS100369,under-withheld on 12 payments: backup: missing TIN,9112.34,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0082,C06,Withholding rate applied vs documentation,LCS100379,under-withheld on 14 payments: presumed foreign: W-8 expired,3045.18,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0083,C06,Withholding rate applied vs documentation,LCS100418,under-withheld on 10 payments: presumed foreign: W-8 expired,5013.6,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0084,C06,Withholding rate applied vs documentation,LCS100456,over-withheld on 16 payments: presumed US: uncured indicia (us_birthplace),37.52,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0085,C06,Withholding rate applied vs documentation,LCS100470,under-withheld on 14 payments: backup: B-notice,885.56,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0086,C06,Withholding rate applied vs documentation,LCS100472,under-withheld on 18 payments: presumed foreign: W-8 expired,35860.42,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0087,C06,Withholding rate applied vs documentation,LCS100480,over-withheld on 8 payments: treaty rate GB,1247.0,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0088,C06,Withholding rate applied vs documentation,LCS100531,over-withheld on 4 payments: treaty rate GB,24.0,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0089,C06,Withholding rate applied vs documentation,LCS100544,under-withheld on 22 payments: presumed US: uncured indicia (us_birthplace),4798.72,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0090,C06,Withholding rate applied vs documentation,LCS100545,under-withheld on 8 payments: no valid treaty claim,361.84,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0091,C06,Withholding rate applied vs documentation,LCS100558,under-withheld on 4 payments: presumed foreign: W-8 expired,21128.7,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0092,C06,Withholding rate applied vs documentation,LCS100564,under-withheld on 10 payments: presumed foreign: W-8 expired,410279.66,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0093,C06,Withholding rate applied vs documentation,LCS100619,under-withheld on 12 payments: presumed foreign: W-8 expired,12012.0,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0094,C06,Withholding rate applied vs documentation,LCS100633,under-withheld on 18 payments: presumed US: uncured indicia (us_address),5800.46,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0095,C06,Withholding rate applied vs documentation,LCS100635,under-withheld on 12 payments: presumed foreign: W-8 expired,848.32,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0096,C06,Withholding rate applied vs documentation,LCS100655,under-withheld on 8 payments: no valid treaty claim,478.72,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0097,C06,Withholding rate applied vs documentation,LCS100732,under-withheld on 10 payments: presumed US: uncured indicia (us_birthplace),53692.96,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0098,C06,Withholding rate applied vs documentation,LCS100735,under-withheld on 12 payments: presumed US: uncured indicia (us_birthplace),3226.62,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0099,C06,Withholding rate applied vs documentation,LCS100748,over-withheld on 4 payments: treaty rate IE,624.52,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0100,C06,Withholding rate applied vs documentation,LCS100758,under-withheld on 10 payments: backup: missing TIN,637.8,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0101,C06,Withholding rate applied vs documentation,LCS100762,under-withheld on 10 payments: backup: missing TIN,8126.64,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0102,C06,Withholding rate applied vs documentation,LCS100828,under-withheld on 14 payments: backup: missing TIN,5000.02,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0103,C06,Withholding rate applied vs documentation,LCS100835,under-withheld on 14 payments: presumed US: uncured indicia (us_birthplace),3935.4,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0104,C06,Withholding rate applied vs documentation,LCS100869,over-withheld on 16 payments: treaty rate GB,2197.2,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0105,C06,Withholding rate applied vs documentation,LCS100932,over-withheld on 4 payments: treaty rate IE,1013.92,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0106,C06,Withholding rate applied vs documentation,LCS100942,under-withheld on 22 payments: presumed foreign: W-8 expired,5545.38,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0107,C06,Withholding rate applied vs documentation,LCS100953,under-withheld on 16 payments: presumed foreign: W-8 expired,17480.96,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0108,C06,Withholding rate applied vs documentation,LCS100954,under-withheld on 16 payments: presumed foreign: W-8 expired,182053.56,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0109,C06,Withholding rate applied vs documentation,LCS100968,under-withheld on 6 payments: presumed US: uncured indicia (us_birthplace),634.6,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0110,C06,Withholding rate applied vs documentation,LCS101020,over-withheld on 8 payments: treaty rate GB,506.36,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0111,C06,Withholding rate applied vs documentation,LCS101027,under-withheld on 12 payments: presumed US: uncured indicia (us_birthplace),15572.8,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0112,C06,Withholding rate applied vs documentation,LCS101033,under-withheld on 6 payments: presumed foreign: W-8 expired,5052.12,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0113,C06,Withholding rate applied vs documentation,LCS101081,under-withheld on 20 payments: backup: missing TIN,5501.04,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0114,C06,Withholding rate applied vs documentation,LCS101091,under-withheld on 16 payments: presumed foreign: W-8 expired,17665.08,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0115,C06,Withholding rate applied vs documentation,LCS101094,under-withheld on 12 payments: no valid treaty claim,1135.36,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0116,C06,Withholding rate applied vs documentation,LCS101102,under-withheld on 20 payments: presumed foreign: W-8 expired,11180.68,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0117,C06,Withholding rate applied vs documentation,LCS101105,under-withheld on 10 payments: backup: B-notice,6084.46,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0118,C06,Withholding rate applied vs documentation,LCS101135,under-withheld on 4 payments: presumed foreign: W-8 expired,9171.0,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0119,C06,Withholding rate applied vs documentation,LCS101139,over-withheld on 12 payments: treaty rate GB,277.56,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0120,C06,Withholding rate applied vs documentation,LCS101145,over-withheld on 4 payments: treaty rate IE,13.88,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0121,C06,Withholding rate applied vs documentation,LCS101151,under-withheld on 12 payments: presumed foreign: W-8 expired,537.68,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0122,C06,Withholding rate applied vs documentation,LCS101161,over-withheld on 8 payments: treaty rate GB,2900.28,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0123,C06,Withholding rate applied vs documentation,LCS101174,under-withheld on 14 payments: presumed US: uncured indicia (us_address),251.62,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0124,C06,Withholding rate applied vs documentation,LCS101192,under-withheld on 18 payments: backup: missing TIN,5885.72,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0125,C06,Withholding rate applied vs documentation,LCS101202,under-withheld on 4 payments: no valid treaty claim,561.44,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0126,C06,Withholding rate applied vs documentation,LCS101240,under-withheld on 6 payments: presumed foreign: W-8 expired,2607.44,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0127,C06,Withholding rate applied vs documentation,LCS101349,under-withheld on 8 payments: backup: B-notice,16516.14,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0128,C06,Withholding rate applied vs documentation,LCS101354,over-withheld on 20 payments: treaty rate IE,626.92,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0129,C06,Withholding rate applied vs documentation,LCS101382,over-withheld on 12 payments: treaty rate GB,580.92,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0130,C06,Withholding rate applied vs documentation,LCS101391,under-withheld on 14 payments: presumed US: uncured indicia (us_birthplace),7663.56,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0131,C06,Withholding rate applied vs documentation,LCS101407,under-withheld on 16 payments: presumed foreign: W-8 expired,352.4,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0132,C06,Withholding rate applied vs documentation,LCS101411,over-withheld on 8 payments: treaty rate IE,142.64,Medium,Tax Operations,Refund via reimbursement / set-off before filing
+EX0133,C06,Withholding rate applied vs documentation,LCS101414,under-withheld on 12 payments: presumed US: uncured indicia (us_birthplace),1471.66,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0134,C06,Withholding rate applied vs documentation,LCS101439,under-withheld on 18 payments: chapter 4: GIIN not verified,13062.66,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0135,C06,Withholding rate applied vs documentation,LCS101638,under-withheld on 2 payments: chapter 4: GIIN not verified,2384.24,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0136,C06,Withholding rate applied vs documentation,LCS101824,under-withheld on 10 payments: chapter 4: GIIN not verified,3861.68,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0137,C06,Withholding rate applied vs documentation,LCS101862,under-withheld on 4 payments: chapter 4: GIIN not verified,34.48,High,Tax Operations,Withholding agent pays the under-withheld tax; fix static data
+EX0138,C06,Withholding rate applied vs documentation,LCS100328,Tax booked under the wrong regime (NRA vs backup),56.16,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0139,C06,Withholding rate applied vs documentation,LCS100544,Tax booked under the wrong regime (NRA vs backup),796.8,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0140,C06,Withholding rate applied vs documentation,LCS101174,Tax booked under the wrong regime (NRA vs backup),247.72,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0141,C06,Withholding rate applied vs documentation,LCS100121,Tax booked under the wrong regime (NRA vs backup),159.0,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0142,C06,Withholding rate applied vs documentation,LCS100633,Tax booked under the wrong regime (NRA vs backup),524.64,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0143,C06,Withholding rate applied vs documentation,LCS100735,Tax booked under the wrong regime (NRA vs backup),473.88,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0144,C06,Withholding rate applied vs documentation,LCS100835,Tax booked under the wrong regime (NRA vs backup),386.76,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0145,C06,Withholding rate applied vs documentation,LCS100968,Tax booked under the wrong regime (NRA vs backup),97.68,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0146,C06,Withholding rate applied vs documentation,LCS101027,Tax booked under the wrong regime (NRA vs backup),432.76,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0147,C06,Withholding rate applied vs documentation,LCS100456,Tax booked under the wrong regime (NRA vs backup),938.08,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0148,C06,Withholding rate applied vs documentation,LCS101391,Tax booked under the wrong regime (NRA vs backup),146.48,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0149,C06,Withholding rate applied vs documentation,LCS101414,Tax booked under the wrong regime (NRA vs backup),544.64,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0150,C06,Withholding rate applied vs documentation,LCS100732,Tax booked under the wrong regime (NRA vs backup),27.72,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0151,C06,Withholding rate applied vs documentation,LCS100138,Tax booked under the wrong regime (NRA vs backup),515.44,Medium,Tax Operations,Reclassify between Form 1042 and Form 945
+EX0152,C07,Income reconciliation: ledger vs tax reporting feed,EV0044,"Ledger income 9,628,723.50 vs reporting feed 9,580,375.50",48348.0,High,Tax Reporting,Find the missing entitlements and add them to the reporting feed
+EX0153,C09,Deposits to the IRS: on time and in full,1042 2026-06-15,"Deposit late: due 2026-06-18, paid 2026-06-25, 4 business days late",140347.84,High,Tax Payments,Pay the balance; assess failure-to-deposit penalty exposure
+EX0154,C09,Deposits to the IRS: on time and in full,945 2026-06-30,"Deposit short: due 2026-07-15, paid 2026-07-15, short $150.00",150.0,High,Tax Payments,Pay the balance; assess failure-to-deposit penalty exposure
+EX0155,C10,CRS data completeness,LCS100008,CRS-reportable individual (GB) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0156,C10,CRS data completeness,LCS100196,CRS-reportable individual (GB) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0157,C10,CRS data completeness,LCS100284,CRS-reportable individual (CA) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0158,C10,CRS data completeness,LCS100440,CRS-reportable individual (IT) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0159,C10,CRS data completeness,LCS100485,CRS-reportable individual (CH) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0160,C10,CRS data completeness,LCS101127,CRS-reportable individual (IN) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0161,C10,CRS data completeness,LCS101187,CRS-reportable individual (FR) without date of birth,0.0,Medium,Tax Reporting,Obtain DOB (self-certification)
+EX0162,C10,CRS data completeness,LCS101436,Passive NFE with no controlling persons on file,0.0,High,Tax Reporting,Obtain controlling person self-certifications
+EX0163,C10,CRS data completeness,LCS101525,Passive NFE with no controlling persons on file,0.0,High,Tax Reporting,Obtain controlling person self-certifications
+EX0164,C10,CRS data completeness,LCS101576,Passive NFE with no controlling persons on file,0.0,High,Tax Reporting,Obtain controlling person self-certifications
+EX0165,C10,CRS data completeness,LCS101710,Passive NFE with no controlling persons on file,0.0,High,Tax Reporting,Obtain controlling person self-certifications
+EX0166,C10,CRS data completeness,LCS101909,Passive NFE with no controlling persons on file,0.0,High,Tax Reporting,Obtain controlling person self-certifications
+EX0167,C12,FATCA reportable accounts without a US TIN,LCS100013,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0168,C12,FATCA reportable accounts without a US TIN,LCS100066,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0169,C12,FATCA reportable accounts without a US TIN,LCS100111,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0170,C12,FATCA reportable accounts without a US TIN,LCS100121,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0171,C12,FATCA reportable accounts without a US TIN,LCS100138,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0172,C12,FATCA reportable accounts without a US TIN,LCS100328,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0173,C12,FATCA reportable accounts without a US TIN,LCS100369,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0174,C12,FATCA reportable accounts without a US TIN,LCS100456,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0175,C12,FATCA reportable accounts without a US TIN,LCS100544,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0176,C12,FATCA reportable accounts without a US TIN,LCS100633,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0177,C12,FATCA reportable accounts without a US TIN,LCS100732,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0178,C12,FATCA reportable accounts without a US TIN,LCS100735,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0179,C12,FATCA reportable accounts without a US TIN,LCS100758,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0180,C12,FATCA reportable accounts without a US TIN,LCS100762,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0181,C12,FATCA reportable accounts without a US TIN,LCS100828,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0182,C12,FATCA reportable accounts without a US TIN,LCS100835,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0183,C12,FATCA reportable accounts without a US TIN,LCS100968,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0184,C12,FATCA reportable accounts without a US TIN,LCS101027,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0185,C12,FATCA reportable accounts without a US TIN,LCS101081,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0186,C12,FATCA reportable accounts without a US TIN,LCS101174,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0187,C12,FATCA reportable accounts without a US TIN,LCS101192,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0188,C12,FATCA reportable accounts without a US TIN,LCS101391,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0189,C12,FATCA reportable accounts without a US TIN,LCS101414,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0190,C12,FATCA reportable accounts without a US TIN,LCS101547,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0191,C12,FATCA reportable accounts without a US TIN,LCS101613,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0192,C12,FATCA reportable accounts without a US TIN,LCS101788,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0193,C12,FATCA reportable accounts without a US TIN,LCS101831,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile
+EX0194,C12,FATCA reportable accounts without a US TIN,LCS101988,FATCA-reportable account without US TIN,0.0,Medium,Tax Operations,Solicit TIN annually; report DOB meanwhile

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified stand-in for FATCA shared types (urn:oecd:ties:stffatcatypes:v2). Not the official IRS schema. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:oecd:ties:stffatcatypes:v2" xmlns="urn:oecd:ties:stffatcatypes:v2" elementFormDefault="qualified">
+  <xs:simpleType name="Country"><xs:restriction base="xs:string"><xs:pattern value="[A-Z]{2}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="NonEmpty"><xs:restriction base="xs:string"><xs:minLength value="1"/></xs:restriction></xs:simpleType>
+  <xs:element name="SendingCompanyIN" type="NonEmpty"/>
+  <xs:element name="TransmittingCountry" type="Country"/>
+  <xs:element name="ReceivingCountry" type="Country"/>
+  <xs:element name="MessageType" type="NonEmpty"/>
+  <xs:element name="MessageRefId" type="NonEmpty"/>
+  <xs:element name="ReportingPeriod" type="xs:date"/>
+  <xs:element name="Timestamp" type="xs:dateTime"/>
+  <xs:element name="ResCountryCode" type="Country"/>
+  <xs:element name="TIN"><xs:complexType><xs:simpleContent><xs:extension base="NonEmpty"><xs:attribute name="issuedBy" type="Country"/></xs:extension></xs:simpleContent></xs:complexType></xs:element>
+  <xs:element name="FirstName" type="NonEmpty"/>
+  <xs:element name="LastName" type="NonEmpty"/>
+  <xs:element name="Name"><xs:complexType mixed="true"><xs:sequence minOccurs="0">
+    <xs:element ref="FirstName"/><xs:element ref="LastName"/></xs:sequence></xs:complexType></xs:element>
+</xs:schema>

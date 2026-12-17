@@ -1,0 +1,13 @@
+control_id,control,owner,exceptions,amount_usd,result
+C01,Documentation validity and expiry,Tax Operations,23,770326.84,EXCEPTIONS
+C02,US indicia and cures,Tax Operations,14,0.0,EXCEPTIONS
+C03,"TIN validation (missing, format, duplicate, B-notice)",Tax Operations,16,0.0,EXCEPTIONS
+C04,Treaty eligibility,Tax Technical,6,0.0,EXCEPTIONS
+C05,GIIN verification against the IRS FFI list,Tax Operations,4,0.0,EXCEPTIONS
+C06,Withholding rate applied vs documentation,Tax Operations,88,1010591.0,EXCEPTIONS
+C07,Income reconciliation: ledger vs tax reporting feed,Tax Reporting,1,48348.0,EXCEPTIONS
+C08,Tax withheld reconciliation: ledger vs feed vs forms,Tax Reporting,0,0.0,PASS
+C09,Deposits to the IRS: on time and in full,Tax Payments,2,140497.84,EXCEPTIONS
+C10,CRS data completeness,Tax Reporting,12,0.0,EXCEPTIONS
+C11,Form 1042-S integrity,Tax Reporting,0,0.0,PASS
+C12,FATCA reportable accounts without a US TIN,Tax Operations,28,0.0,EXCEPTIONS

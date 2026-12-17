@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified schema following the FATCA XML v2.0 element structure. NOT the official IRS FATCA XSD. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="urn:oecd:ties:fatca:v2" xmlns:sfa="urn:oecd:ties:stffatcatypes:v2"
+           targetNamespace="urn:oecd:ties:fatca:v2" elementFormDefault="qualified">
+  <xs:import namespace="urn:oecd:ties:stffatcatypes:v2" schemaLocation="sfa_simplified.xsd"/>
+  <xs:complexType name="Money"><xs:simpleContent><xs:extension base="xs:decimal">
+    <xs:attribute name="currCode" use="required"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="[A-Z]{3}"/></xs:restriction></xs:simpleType></xs:attribute>
+  </xs:extension></xs:simpleContent></xs:complexType>
+  <xs:complexType name="DocSpec"><xs:sequence>
+    <xs:element name="DocTypeIndic"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="FATCA1[1-4]?|FATCA[2-4]"/></xs:restriction></xs:simpleType></xs:element>
+    <xs:element name="DocRefId"><xs:simpleType><xs:restriction base="xs:string"><xs:minLength value="1"/></xs:restriction></xs:simpleType></xs:element>
+  </xs:sequence></xs:complexType>
+  <xs:complexType name="Party"><xs:sequence>
+    <xs:element ref="sfa:ResCountryCode" minOccurs="0"/><xs:element ref="sfa:TIN"/><xs:element ref="sfa:Name"/>
+  </xs:sequence></xs:complexType>
+  <xs:element name="FATCA_OECD"><xs:complexType><xs:sequence>
+    <xs:element name="MessageSpec"><xs:complexType><xs:sequence>
+      <xs:element ref="sfa:SendingCompanyIN"/><xs:element ref="sfa:TransmittingCountry"/><xs:element ref="sfa:ReceivingCountry"/>
+      <xs:element ref="sfa:MessageType"/><xs:element ref="sfa:MessageRefId"/><xs:element ref="sfa:ReportingPeriod"/><xs:element ref="sfa:Timestamp"/>
+    </xs:sequence></xs:complexType></xs:element>
+    <xs:element name="FATCA"><xs:complexType><xs:sequence>
+      <xs:element name="ReportingFI"><xs:complexType><xs:sequence>
+        <xs:element ref="sfa:ResCountryCode"/><xs:element ref="sfa:TIN"/><xs:element ref="sfa:Name"/><xs:element name="DocSpec" type="DocSpec"/>
+      </xs:sequence></xs:complexType></xs:element>
+      <xs:element name="ReportingGroup"><xs:complexType><xs:sequence>
+        <xs:element name="AccountReport" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+          <xs:element name="DocSpec" type="DocSpec"/>
+          <xs:element name="AccountNumber"><xs:simpleType><xs:restriction base="xs:string"><xs:minLength value="1"/></xs:restriction></xs:simpleType></xs:element>
+          <xs:element name="AccountHolder"><xs:complexType><xs:sequence>
+            <xs:choice><xs:element name="Individual" type="Party"/><xs:element name="Organisation" type="Party"/></xs:choice>
+            <xs:element name="AcctHolderType" minOccurs="0"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="FATCA10[1-5]"/></xs:restriction></xs:simpleType></xs:element>
+          </xs:sequence></xs:complexType></xs:element>
+          <xs:element name="SubstantialOwner" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+            <xs:element name="Individual" type="Party"/></xs:sequence></xs:complexType></xs:element>
+          <xs:element name="AccountBalance" type="Money"/>
+          <xs:element name="Payment" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+            <xs:element name="Type"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="FATCA50[1-4]"/></xs:restriction></xs:simpleType></xs:element>
+            <xs:element name="PaymentAmnt" type="Money"/>
+          </xs:sequence></xs:complexType></xs:element>
+        </xs:sequence></xs:complexType></xs:element>
+      </xs:sequence></xs:complexType></xs:element>
+    </xs:sequence></xs:complexType></xs:element>
+  </xs:sequence><xs:attribute name="version" type="xs:string" use="required"/></xs:complexType></xs:element>
+</xs:schema>

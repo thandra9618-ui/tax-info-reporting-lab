@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified schema following the OECD CRS XML v2.0 element structure. Enforces element order, required elements and
+     code lists used by this project. It is NOT the official OECD XSD: validate against that before any real submission. -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="urn:oecd:ties:crs:v2" xmlns:stf="urn:oecd:ties:crsstf:v5"
+           targetNamespace="urn:oecd:ties:crs:v2" elementFormDefault="qualified">
+  <xs:import namespace="urn:oecd:ties:crsstf:v5" schemaLocation="crsstf_simplified.xsd"/>
+  <xs:simpleType name="Country"><xs:restriction base="xs:string"><xs:pattern value="[A-Z]{2}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="NonEmpty"><xs:restriction base="xs:string"><xs:minLength value="1"/></xs:restriction></xs:simpleType>
+  <xs:complexType name="Money"><xs:simpleContent><xs:extension base="xs:decimal">
+    <xs:attribute name="currCode" use="required"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="[A-Z]{3}"/></xs:restriction></xs:simpleType></xs:attribute>
+  </xs:extension></xs:simpleContent></xs:complexType>
+  <xs:complexType name="TIN"><xs:simpleContent><xs:extension base="NonEmpty">
+    <xs:attribute name="issuedBy" type="Country"/><xs:attribute name="unknown" type="xs:boolean"/>
+  </xs:extension></xs:simpleContent></xs:complexType>
+  <xs:complexType name="IN"><xs:simpleContent><xs:extension base="NonEmpty"><xs:attribute name="issuedBy" type="Country"/></xs:extension></xs:simpleContent></xs:complexType>
+  <xs:complexType name="Address"><xs:sequence>
+    <xs:element name="CountryCode" type="Country"/>
+    <xs:element name="AddressFix"><xs:complexType><xs:sequence>
+      <xs:element name="Street" type="NonEmpty"/><xs:element name="PostCode" type="NonEmpty"/><xs:element name="City" type="NonEmpty"/>
+    </xs:sequence></xs:complexType></xs:element>
+  </xs:sequence></xs:complexType>
+  <xs:complexType name="DocSpec"><xs:sequence><xs:element ref="stf:DocTypeIndic"/><xs:element ref="stf:DocRefId"/></xs:sequence></xs:complexType>
+  <xs:complexType name="Person"><xs:sequence>
+    <xs:element name="ResCountryCode" type="Country" maxOccurs="unbounded"/>
+    <xs:element name="TIN" type="TIN" maxOccurs="unbounded"/>
+    <xs:element name="Name"><xs:complexType><xs:sequence><xs:element name="FirstName" type="NonEmpty"/><xs:element name="LastName" type="NonEmpty"/></xs:sequence></xs:complexType></xs:element>
+    <xs:element name="Address" type="Address"/>
+    <xs:element name="BirthInfo" minOccurs="0"><xs:complexType><xs:sequence><xs:element name="BirthDate" type="xs:date"/></xs:sequence></xs:complexType></xs:element>
+  </xs:sequence></xs:complexType>
+  <xs:complexType name="Organisation"><xs:sequence>
+    <xs:element name="ResCountryCode" type="Country" maxOccurs="unbounded"/>
+    <xs:element name="IN" type="IN" maxOccurs="unbounded"/>
+    <xs:element name="Name" type="NonEmpty"/>
+    <xs:element name="Address" type="Address"/>
+  </xs:sequence></xs:complexType>
+  <xs:element name="CRS_OECD"><xs:complexType><xs:sequence>
+    <xs:element name="MessageSpec"><xs:complexType><xs:sequence>
+      <xs:element name="SendingCompanyIN" type="NonEmpty"/>
+      <xs:element name="TransmittingCountry" type="Country"/>
+      <xs:element name="ReceivingCountry" type="Country"/>
+      <xs:element name="MessageType" fixed="CRS" type="xs:string"/>
+      <xs:element name="MessageRefId" type="NonEmpty"/>
+      <xs:element name="MessageTypeIndic"><xs:simpleType><xs:restriction base="xs:string">
+        <xs:enumeration value="CRS701"/><xs:enumeration value="CRS702"/><xs:enumeration value="CRS703"/></xs:restriction></xs:simpleType></xs:element>
+      <xs:element name="ReportingPeriod" type="xs:date"/>
+      <xs:element name="Timestamp" type="xs:dateTime"/>
+    </xs:sequence></xs:complexType></xs:element>
+    <xs:element name="CrsBody" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+      <xs:element name="ReportingFI"><xs:complexType><xs:sequence>
+        <xs:element name="ResCountryCode" type="Country"/><xs:element name="IN" type="IN"/><xs:element name="Name" type="NonEmpty"/>
+        <xs:element name="Address" type="Address"/><xs:element name="DocSpec" type="DocSpec"/>
+      </xs:sequence></xs:complexType></xs:element>
+      <xs:element name="ReportingGroup"><xs:complexType><xs:sequence>
+        <xs:element name="AccountReport" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+          <xs:element name="DocSpec" type="DocSpec"/>
+          <xs:element name="AccountNumber" type="NonEmpty"/>
+          <xs:element name="AccountHolder"><xs:complexType><xs:choice>
+            <xs:element name="Individual" type="Person"/>
+            <xs:sequence><xs:element name="Organisation" type="Organisation"/>
+              <xs:element name="AcctHolderType"><xs:simpleType><xs:restriction base="xs:string">
+                <xs:enumeration value="CRS101"/><xs:enumeration value="CRS102"/><xs:enumeration value="CRS103"/></xs:restriction></xs:simpleType></xs:element>
+            </xs:sequence>
+          </xs:choice></xs:complexType></xs:element>
+          <xs:element name="ControllingPerson" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+            <xs:element name="Individual" type="Person"/>
+            <xs:element name="CtrlgPersonType"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="CRS8[01][0-9]"/></xs:restriction></xs:simpleType></xs:element>
+          </xs:sequence></xs:complexType></xs:element>
+          <xs:element name="AccountBalance" type="Money"/>
+          <xs:element name="Payment" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+            <xs:element name="Type"><xs:simpleType><xs:restriction base="xs:string">
+              <xs:enumeration value="CRS501"/><xs:enumeration value="CRS502"/><xs:enumeration value="CRS503"/><xs:enumeration value="CRS504"/></xs:restriction></xs:simpleType></xs:element>
+            <xs:element name="PaymentAmnt" type="Money"/>
+          </xs:sequence></xs:complexType></xs:element>
+        </xs:sequence></xs:complexType></xs:element>
+      </xs:sequence></xs:complexType></xs:element>
+    </xs:sequence></xs:complexType></xs:element>
+  </xs:sequence><xs:attribute name="version" type="xs:string" use="required"/></xs:complexType></xs:element>
+</xs:schema>
